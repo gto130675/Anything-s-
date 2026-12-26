@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>恐龍島</title>
+<meta name="claude:search" content="給五歲左右孩子玩的學習小遊戲，用說話和圖案引導，不用認字。島上有三個地方：餵恐龍多多練數量，排箭頭送恐龍蛋練邏輯，拼形狀修橋練圖形。畫面是明亮的卡通海島，太陽下山就休息。Kids learning game, preschool counting, coding and shapes.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#74d3e2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@500;800&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="world" aria-hidden="true"></div>
+<main id="scene" tabindex="-1"></main>
+
+<dialog id="panel" aria-labelledby="panel-title">
+  <form method="dialog" class="top"><h2 id="panel-title">給大人</h2><button class="chunky plain">關閉</button></form>
+  <fieldset>
+    <legend>難度</legend>
+    <label><input type="radio" name="level" value="0"><span>簡單<small>數到 5、短路線</small></span></label>
+    <label><input type="radio" name="level" value="1"><span>剛好<small>數到 10、拼形狀</small></span></label>
+    <label><input type="radio" name="level" value="2"><span>挑戰<small>加減、長路線</small></span></label>
+  </fieldset>
+  <fieldset>
+    <legend>太陽多久下山</legend>
+    <label><input type="radio" name="minutes" value="10"><span>10 分鐘</span></label>
+    <label><input type="radio" name="minutes" value="15"><span>15 分鐘</span></label>
+    <label><input type="radio" name="minutes" value="0"><span>不下山</span></label>
+  </fieldset>
+  <p class="note">太陽下山後，玩完手上這一局就休息。休息半小時以上，再打開就是新的早上。</p>
+  <button class="chunky" id="wake" hidden>叫醒多多，重新開始一天</button>
+  <div class="checks">
+    <label><input type="checkbox" id="voice"><span>語音說明</span></label>
+    <label><input type="checkbox" id="sound"><span>音效</span></label>
+  </div>
+  <p class="note warn" id="no-voice" hidden>這台裝置目前找不到國語語音，請大人幫忙唸題目，或改用 Safari、Chrome 打開。</p>
+  <h3>他在練什麼，可以怎麼問</h3>
+  <dl>
+    <dt>餵多多</dt><dd>數量、湊到指定的數。問他：「還差幾個？你怎麼知道？」</dd>
+    <dt>送恐龍蛋</dt><dd>先想順序再動手，錯了找出是哪一步。問他：「多多會走到哪裡？」</dd>
+    <dt>修橋</dt><dd>形狀、旋轉、兩塊拼成一塊。問他：「哪兩塊可以拼成正方形？」</dd>
+  </dl>
+  <claude-share></claude-share>
+</dialog>
+
+<script src="js/art.js"></script>
+<script src="js/core.js"></script>
+<script src="js/feed.js"></script>
+<script src="js/path.js"></script>
+<script src="js/bridge.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
