@@ -63,6 +63,7 @@ panel.onchange = ({ target: el }) => {
   if (el.id === 'sound' && el.checked) Sfx.bell();
   $('#wake').hidden = !Day.over();
 };
+$('#close').onclick = () => panel.close();
 $('#wake').onclick = () => { Day.wake(); panel.close(); };
 panel.onclick = e => { if (e.target === panel) panel.close(); };
 panel.onclose = () => { if (!here.game) hub(); };

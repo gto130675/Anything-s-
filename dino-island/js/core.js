@@ -177,7 +177,7 @@ function openScene(cls, html) {
   $$('.ghost').forEach(g => g.remove());
   scene.className = cls;
   scene.innerHTML = html;
-  scene.focus({ preventScroll: true });
+  if (visit) scene.focus({ preventScroll: true });
   return ++visit;
 }
 
